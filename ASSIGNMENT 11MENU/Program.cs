@@ -63,6 +63,10 @@ internal class Program
     } 
      static void Main(string[] args)
     {
+        Console.WriteLine("================================");
+        Console.WriteLine("System Date: " + DateTime.Now.ToString("dd/MM/yyyy"));
+        Console.WriteLine("System Time: " + DateTime.Now.ToString("hh:mm tt"));
+        Console.WriteLine("================================");
         Console.WriteLine("==============================");
         Console.WriteLine(" Welcome to Course Management");
         Console.WriteLine("==============================");
@@ -101,7 +105,10 @@ internal class Program
             item.DisplayCourses();
         }
         List<Enrollments>enrollments=new List<Enrollments>();
-        
+        Console.WriteLine("===== System Statistics =====");
+        Console.WriteLine("Total Courses: " + courses.Count);
+        Console.WriteLine("Total Trainees: " + trainees.Count);
+        Console.WriteLine("=============================");
         while (true)
         {
                 Console.WriteLine("MENU CONSOLE:");  
