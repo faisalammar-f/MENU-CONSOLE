@@ -63,15 +63,15 @@ internal class Program
     } 
      static void Main(string[] args)
     {
-        Console.WriteLine("Application Version: 1.0.0");
+        Console.WriteLine("Application version: 1.0.0");
         Console.WriteLine("================================");
-        Console.WriteLine("System Date: " + DateTime.Now.ToString("dd/MM/yyyy"));
-        Console.WriteLine("System Time: " + DateTime.Now.ToString("hh:mm tt"));
-        Console.WriteLine("================================");
+        Console.WriteLine("System Date:"+DateTime.Now.ToString("dd/MM/yyyy"));
+        Console.WriteLine("System Time:"+DateTime.Now.ToString("hh:mm tt"));
+        Console.WriteLine("===============================");
         Console.WriteLine("==============================");
-        Console.WriteLine(" Welcome to Course Management");
-        Console.WriteLine("==============================");
-        Console.WriteLine("Manage your courses and trainees easily!");
+        Console.WriteLine(" Welcome to Course Mangement");
+        Console.WriteLine("=============================");
+        Console.WriteLine("Manage your courcses and trainees easily");
         List<Person>people=new List<Person>()
         {
             new Trainees(77,"ali mousa","alimo88@gmail.com"),
@@ -107,8 +107,8 @@ internal class Program
         }
         List<Enrollments>enrollments=new List<Enrollments>();
         Console.WriteLine("===== System Statistics =====");
-        Console.WriteLine("Total Courses: " + courses.Count);
-        Console.WriteLine("Total Trainees: " + trainees.Count);
+        Console.WriteLine("Total Courses:"+courses.Count);
+        Console.WriteLine("Total Trainees:"+trainees.Count);
         Console.WriteLine("=============================");
         while (true)
         {
