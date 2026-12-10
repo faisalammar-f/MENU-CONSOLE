@@ -63,6 +63,7 @@ internal class Program
     } 
      static void Main(string[] args)
     {
+        Console.WriteLine("Application Version: 1.0.0");
         Console.WriteLine("================================");
         Console.WriteLine("System Date: " + DateTime.Now.ToString("dd/MM/yyyy"));
         Console.WriteLine("System Time: " + DateTime.Now.ToString("hh:mm tt"));
